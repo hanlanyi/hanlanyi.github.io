@@ -20,7 +20,6 @@ const GISCUS = {
 const SOCIAL = [
   ['youtube', 'YouTube', 'https://youtube.com/@hanlanyi'],
   ['patreon', 'Patreon', 'https://www.patreon.com/hanlanyi'],
-  ['instagram', 'Instagram', 'https://instagram.com/hanlanyi'],
   ['github', 'GitHub', 'https://github.com/hanlanyi'],
   ['linkedin', 'LinkedIn', 'https://www.linkedin.com/in/lanyihan/'],
   ['x', 'X', 'https://x.com/HANLanyiAA'],

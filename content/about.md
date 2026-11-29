@@ -12,8 +12,6 @@ Hi there! I'd love to hear your thoughts. Feel free to leave a [comment](https:/
 
 [Patreon](https://www.patreon.com/hanlanyi)
 
-[Instagram](https://www.instagram.com/hanlanyi)
-
 [Medium](https://medium.com/@hanlanyi)
 
 [GitHub](https://github.com/hanlanyi)
