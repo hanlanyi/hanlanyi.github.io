@@ -29,7 +29,7 @@
     $$('.queue a').forEach((a, i) => a.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return; // let people open YouTube in a new tab
       e.preventDefault();
-      select(a, i === 0 ? 'Latest video' : 'Now playing');
+      select(a, a.dataset.label || (i === 0 ? 'Latest video' : 'Now playing'));
       play(a.dataset.video);
       history.replaceState(null, '', `?v=${a.dataset.video}`);
       player.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

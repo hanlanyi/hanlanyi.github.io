@@ -80,7 +80,11 @@ const posts = fs.readdirSync(path.join(ROOT, 'content', 'posts')).filter((f) => 
   };
 }).sort((a, b) => b.date.localeCompare(a.date));
 
-const videos = JSON.parse(read('data', 'videos.json')).videos;
+const videoData = JSON.parse(read('data', 'videos.json'));
+const pinnedVideo = videoData.pinned && videoData.videos.find((v) => v.id === videoData.pinned);
+const videos = pinnedVideo
+  ? [pinnedVideo, ...videoData.videos.filter((v) => v.id !== pinnedVideo.id)]
+  : videoData.videos;
 const journey = JSON.parse(read('data', 'journey.json'));
 const about = marked.parse(frontMatter(read('content', 'about.md')).body);
 
@@ -149,12 +153,13 @@ write('.nojekyll', '');
 
 // Home: the channel comes first.
 const [hero, ...rest] = videos;
+const isPinned = (v) => Boolean(pinnedVideo && v.id === pinnedVideo.id);
 const thumb = (id, q = 'mqdefault') => `https://i.ytimg.com/vi/${id}/${q}.jpg`;
 const queueItem = (v, current) => `
-  <li><a href="https://www.youtube.com/watch?v=${v.id}" data-video="${v.id}" data-title="${esc(v.title)}" data-date="${niceDate(v.published)}" data-views="${compact(v.views)}"${current ? ' aria-current="true"' : ''}>
+  <li><a href="https://www.youtube.com/watch?v=${v.id}" data-video="${v.id}" data-title="${esc(v.title)}" data-date="${niceDate(v.published)}" data-views="${compact(v.views)}"${isPinned(v) ? ' data-label="Pinned video"' : ''}${current ? ' aria-current="true"' : ''}>
     <img src="${thumb(v.id)}" alt="" width="320" height="180" loading="lazy">
     <span class="q-title">${esc(v.title)}</span>
-    <span class="q-meta">${niceDate(v.published)} · ${compact(v.views)} views</span>
+    <span class="q-meta">${isPinned(v) ? 'Pinned · ' : ''}${niceDate(v.published)} · ${compact(v.views)} views</span>
   </a></li>`;
 
 write('index.html', page({
@@ -170,7 +175,7 @@ write('index.html', page({
       </button>
     </div>
     <div class="now">
-      <p class="eyebrow"><span data-now-label>Latest video</span> · <span data-now-date>${niceDate(hero.published)}</span> · <span data-now-views>${compact(hero.views)}</span> views</p>
+      <p class="eyebrow"><span data-now-label>${pinnedVideo ? 'Pinned video' : 'Latest video'}</span> · <span data-now-date>${niceDate(hero.published)}</span> · <span data-now-views>${compact(hero.views)}</span> views</p>
       <h1 data-now-title>${esc(hero.title)}</h1>
       <p class="now-links"><a data-now-link href="https://www.youtube.com/watch?v=${hero.id}" target="_blank" rel="noopener">Open on YouTube</a><a class="sub" href="https://www.youtube.com/@hanlanyi?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></p>
     </div>

@@ -28,7 +28,8 @@ try {
   const byId = new Map(existing.videos.map((v) => [v.id, v]));
   for (const v of fresh) byId.set(v.id, v);
   const videos = [...byId.values()].sort((a, b) => b.published.localeCompare(a.published));
-  fs.writeFileSync(FILE, JSON.stringify({ channel: CHANNEL, videos }, null, 2) + '\n');
+  const out = { channel: CHANNEL, ...(existing.pinned ? { pinned: existing.pinned } : {}), videos };
+  fs.writeFileSync(FILE, JSON.stringify(out, null, 2) + '\n');
   console.log(`videos: ${videos.length} total (${fresh.length} from feed)`);
 } catch (err) {
   // Never break a deploy because YouTube was unreachable: keep what we have.

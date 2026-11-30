@@ -1,18 +1,68 @@
 {
   "channel": "UCrgATm2Cr_rK_VoARwFBFFA",
+  "pinned": "o6BjPedASX0",
   "videos": [
+    {
+      "id": "4LfhW1U0nog",
+      "title": "What If AI Stepped Out of the Chat Box? #shorts",
+      "published": "2026-11-30T01:38:51+00:00",
+      "views": 98,
+      "description": "Most AI today is trapped in a flat chat box. With AAA (AI AR Assistant) I wanted to see what happens when AI agents get visible bodies, understand the real furniture around you, and can change the room in real time.\n\n▶ Watch the full demo: https://youtu.be/o6BjPedASX0\n\n#MetaQuest3 #MixedReality #AIAgents #SpatialComputing #Shorts"
+    },
+    {
+      "id": "uuu-htAZeKw",
+      "title": "I Typo'd \"Pyramid\" and My AI Agent Still Built It #shorts",
+      "published": "2026-11-30T01:36:55+00:00",
+      "views": 140,
+      "description": "I asked Anno for a \"pyrioid\". The local model still understood, and its 27 voxel blocks morphed into a floating red pyramid above my desk, then folded back into a cube.\n\n▶ Watch the full demo: https://youtu.be/o6BjPedASX0\n\n#MetaQuest3 #MixedReality #AIAgents #LocalLLM #Shorts"
+    },
+    {
+      "id": "iVP-LGCUUDw",
+      "title": "Meet the 3 AI Agents Living in My Room #shorts",
+      "published": "2026-11-30T01:34:15+00:00",
+      "views": 29,
+      "description": "Atto is the brain, Acco is the builder, Anno is the shapeshifter: three AI agents that live in my room on Meta Quest 3, running on a local LLM.\n\n▶ Watch the full demo: https://youtu.be/o6BjPedASX0\n\n#MetaQuest3 #MixedReality #AIAgents #LocalLLM #Shorts"
+    },
+    {
+      "id": "o6BjPedASX0",
+      "title": "AAA: I Built 3 Local AI Agents That Live in My Room",
+      "published": "2026-11-29T18:09:58+00:00",
+      "views": 6,
+      "description": "What happens when AI agents step out of a flat chat box and into your real room?\n\nAAA (AI AR Assistant) is a mixed-reality multi-agent project I'm building on Meta Quest 3. In this first demo, filmed inside the headset in one continuous take, three agents remember who I am, understand where my desk is, and change the room in real time. Everything runs on a local LLM on my laptop: no cloud API, no subscription.\n\n🌐 Website & interactive demo: https://hanlanyi.github.io/aaa/\n💻 Source code: https:"
+    },
+    {
+      "id": "4s4JvsNwaAw",
+      "title": "RayNeo V3 Unboxing",
+      "published": "2026-11-29T08:10:45+00:00",
+      "views": 143,
+      "description": "#shorts #unboxing #RayNeo #RayNeoV3 #smartglasses #augmentedreality #asmr\n\nRayNeo V3 AI camera smart glasses ASMR unboxing — charging case, prescription lens frame, magnetic cable, and hands-on close-up."
+    },
+    {
+      "id": "DJDOgoc0QOo",
+      "title": "StarV Air 2 Unboxing",
+      "published": "2026-11-29T08:10:45+00:00",
+      "views": 1176,
+      "description": "#shorts #unboxing #StarV #StarVAir2 #augmentedreality #arglasses #asmr\n\nMeizu StarV Air 2 waveguide AR glasses ASMR unboxing — peel, lift, carrying case, accessories, and green waveguide lens reveal."
+    },
+    {
+      "id": "_-BXs34bh44",
+      "title": "Mac mini Unboxing",
+      "published": "2026-11-29T08:10:45+00:00",
+      "views": 1508,
+      "description": "#shorts #unboxing #MacMini #Apple #localai #tech #asmr\n\nApple Mac mini ASMR unboxing — shipping box pull-tab, compact aluminum design, braided power cord, ports, and hands-on reveal."
+    },
     {
       "id": "p54Ysu4Y6lI",
       "title": "[Vlog] INMO Air 2 Unboxing and Visiting Bruce Lee with All in One AR Glasses",
       "published": "2024-06-29T15:16:25+00:00",
-      "views": 1340,
+      "views": 1341,
       "description": "#augmentedreality #unboxing #brucelee #hongkong \nIs choosing all in one AR glasses for vlogging a wise idea? Does the camera have other usages besides video taking?"
     },
     {
       "id": "i-jY2cIlOGk",
       "title": "XReal Beam Pro Sample Videos Side-by-Side 3D",
       "published": "2024-06-22T09:07:57+00:00",
-      "views": 4717,
+      "views": 4771,
       "description": "#unboxing #xreal #augmentedreality #3dsbs \nThere are 4 videos that I took with XReal Beam Pro, and 1 I used from Media Storm, which looks absolutely stunning.\nI believe, in a near future, taking side-by-side 3D videos with XReal Beam Pro, and enjoy them with XReal Air or other light weight AR glasses will be a new trend.\n\nChapters:\n0:00 Outdoor\n0:45 Mall\n2:01 Desk\n2:17 Rubik's Cube\n2:29 Media Storm"
     },
     {
