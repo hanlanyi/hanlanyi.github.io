@@ -81,10 +81,11 @@ const posts = fs.readdirSync(path.join(ROOT, 'content', 'posts')).filter((f) => 
 }).sort((a, b) => b.date.localeCompare(a.date));
 
 const videoData = JSON.parse(read('data', 'videos.json'));
-const pinnedVideo = videoData.pinned && videoData.videos.find((v) => v.id === videoData.pinned);
+const longVideos = videoData.videos.filter((v) => !v.short);
+const pinnedVideo = videoData.pinned && longVideos.find((v) => v.id === videoData.pinned);
 const videos = pinnedVideo
-  ? [pinnedVideo, ...videoData.videos.filter((v) => v.id !== pinnedVideo.id)]
-  : videoData.videos;
+  ? [pinnedVideo, ...longVideos.filter((v) => v.id !== pinnedVideo.id)]
+  : longVideos;
 const journey = JSON.parse(read('data', 'journey.json'));
 const about = marked.parse(frontMatter(read('content', 'about.md')).body);
 
