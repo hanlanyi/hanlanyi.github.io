@@ -10,12 +10,6 @@ Hi there! I'd love to hear your thoughts. Feel free to leave a [comment](https:/
 
 [X](https://x.com/hanlanyiaa)
 
-[Patreon](https://www.patreon.com/hanlanyi)
-
-[Medium](https://medium.com/@hanlanyi)
-
 [GitHub](https://github.com/hanlanyi)
 
 [itch](https://hanlanyi.itch.io)
-
-[tiktok](https://tiktok.com/@hanlanyi)
